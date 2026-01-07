@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, sans-serif;
+}
+body {
+  background-color: #f3f4f6;
+}
+.container {
+  padding-top: 60px;
+  display: flex;
+  justify-content: center;
+}
+.todo_container {
+  background-color: #fff;
+  width: 377px;
+  height: fit-content;
+  box-shadow: 0px 0px 12px 0px rgba(0, 0, 0, 0.16);
+  padding: 24px 16px;
+  border-radius: 6px;
+}
+h1 {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+#new_task {
+  padding-left: 16px;
+  width: 280px;
+  height: 40px;
+  border: solid 1px #e4e4e7;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 400;
+}
+#submit_btn {
+  width: 60px;
+  height: 40px;
+  background-color: #3c82f6;
+  color: #f9f9f9;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.filters {
+  margin: 20px 0px 32px 0px;
+  display: flex;
+  gap: 6px;
+}
+.btn {
+  height: 32px;
+  background-color: #f3f4f6;
+  color: #363636;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+.all {
+  width: 38px;
+}
+.active {
+  width: 60px;
+}
+.complete {
+  width: 87px;
+}
+.chosen {
+  background-color: #3c82f6 !important;
+  color: white !important;
+}
+.no {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b7280;
+}
+.item {
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9fafb;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 19px;
+  transition: all 0.2s ease-in-out;
+}
+.item:hover {
+  background-color: #f3f4f6;
+}
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+.item p {
+  flex: 1;
+  margin: 0 10px;
+  font-size: 14px;
+  color: #111827;
+}
+.item p.done {
+  text-decoration: line-through;
+}
+.delete-btn {
+  background-color: #fef2f2;
+  color: #ef4444;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.progress {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+}
+.task-count {
+  font-size: 14px;
+  color: #6b7280;
+}
+.clear-completed {
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 14px;
+  cursor: pointer;
+}
+.footer {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+  margin-top: 40px;
+}
+.blue {
+  color: #3b73ed;
+}
